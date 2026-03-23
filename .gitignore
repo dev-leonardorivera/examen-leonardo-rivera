@@ -1,0 +1,8 @@
+#ignorar directorios
+build/ 
+dist/ 
+#archivos .class
+*.class  
+
+#carpeta
+nbproject/private/
